@@ -5,10 +5,11 @@ data/
 __pycache__/
 *.py[cod]
 
-# PyInstaller 构建产物
-build/
-dist/
+# PyInstaller 构建产物（仅根目录，ui/dist 是前端构建产物需要入库）
+/build/
+/dist/
 *.exe
+ui/node_modules/
 
 # 编辑器 / 系统文件
 .vscode/
