@@ -1,0 +1,17 @@
+# 运行时数据（设置、密钥库缓存、素材缓存、入库记录、已下载修改器）
+data/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# PyInstaller 构建产物
+build/
+dist/
+*.exe
+
+# 编辑器 / 系统文件
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
